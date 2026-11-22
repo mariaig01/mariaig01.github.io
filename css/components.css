@@ -806,9 +806,7 @@
   line-height: 1.5;
 }
 
-.edu-card--upcoming {
-  border-style: dashed;
-  border-color: rgba(255, 166, 205, 0.15);
+.edu-card--in-progress {
   grid-column: 1 / -1;
 }
 
