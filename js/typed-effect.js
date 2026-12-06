@@ -11,10 +11,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const phrases = [
     'build secure web applications',
-    'work with Angular, Astro & Laravel',
-    'hold Cisco & Microsoft security certs',
-    'protect what I know how to build',
-    'train AI & computer vision models'
+    'review code for security issues',
+    'design OT threat detection labs',
+    'add security checks to CI/CD',
+    'design least-privilege AWS environments'
   ];
 
   const TYPE_SPEED = 80;
